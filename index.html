@@ -1,0 +1,1 @@
+<button onclick="a=new AudioContext();[294,294,587,440,415,392,349,294,349,392,262,262,587,440,415,392,349,294,349,392].forEach((f,i)=>{o=a.createOscillator();o.type='square';o.frequency.value=f;o.connect(a.destination);o.start(a.currentTime+i*.15);o.stop(a.currentTime+i*.15+.12)})">▶ PLAY</button>
